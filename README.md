@@ -74,8 +74,8 @@ View Project
 
 📫 Connect With Me
 
-GitHub: Diksha0608
+GitHub: https://github.com/Diksha0608
 
-LinkedIn: My LinkedIn Profile
+LinkedIn: https://www.linkedin.com/in/dkunj9/
 
 ⭐ Thank you for visiting my GitHub profile!
