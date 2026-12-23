@@ -1,14 +1,81 @@
-### Hi there 👋, my name is Diksha Kumari
+Hi, I'm Diksha Kumari 👋
 
+Frontend Developer | React Developer
 
+I'm a frontend developer with 1 year of professional experience, focused on building responsive and user-friendly web applications.
 
-I'm a Frontend Developer passionate about building engaging user interfaces. I have been working as a React Developer for the past three year and have gained a lot of experience in the field. In addition to my React development skills, I am also an expert in HTML5, CSS3,VueJs,TypeScript and JavaScript. I have a deep understanding of the latest web development trends and technologies. I really enjoy wireframing, ui, ux and design in general.
+I enjoy creating clean user interfaces, developing reusable React components, and learning modern frontend technologies.
 
-Skills: VUE JS / REACT / JS / HTML / CSS/ JAVASCRIPT/ TYPESCRIPT/ MATERIAL UI/ Vanilla CSS/ Django
+👩‍💻 About Me
 
-- 🔭 I’m currently working on Weather App
-- 📫 How to reach me: dikshadishu1802@gmail.com 
+💼 I have 1 year of professional development experience.
 
+⚛️ I work with React and frontend technologies.
 
- 
+🌱 I'm continuously improving my JavaScript and TypeScript skills.
 
+🎨 I'm interested in UI development and creating responsive web experiences.
+
+🚀 I enjoy building projects that solve practical problems.
+
+🛠️ Technical Skills
+
+Frontend:
+
+HTML5
+
+CSS3
+
+JavaScript
+
+React.js
+
+TypeScript
+
+Tailwind CSS
+
+Tools:
+
+Git
+
+GitHub
+
+VS Code
+
+npm
+
+Other Technologies:
+
+Vue.js
+
+Material UI
+
+Keep only technologies you can genuinely discuss in an interview.
+
+🚀 Featured Projects
+
+1. Smart Travel Agency Dashboard
+
+A travel agency dashboard developed using React, TypeScript and Tailwind CSS.
+
+View Project
+
+2. Personal Portfolio Website
+
+A personal portfolio website built with React to showcase my skills and projects.
+
+View Project
+
+3. Weather App
+
+A weather application demonstrating frontend development and API integration.
+
+View Project
+
+📫 Connect With Me
+
+GitHub: Diksha0608
+
+LinkedIn: My LinkedIn Profile
+
+⭐ Thank you for visiting my GitHub profile!
