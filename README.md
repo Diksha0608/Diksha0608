@@ -2,13 +2,13 @@ Hi, I'm Diksha Kumari 👋
 
 Frontend Developer | React Developer
 
-I'm a frontend developer with 1 year of professional experience, focused on building responsive and user-friendly web applications.
+I'm a frontend developer with 3 year of professional experience, focused on building responsive and user-friendly web applications.
 
 I enjoy creating clean user interfaces, developing reusable React components, and learning modern frontend technologies.
 
 👩‍💻 About Me
 
-💼 I have 1 year of professional development experience.
+💼 I have 3 year of professional development experience.
 
 ⚛️ I work with React and frontend technologies.
 
