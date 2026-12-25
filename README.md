@@ -1,81 +1,129 @@
-Hi, I'm Diksha Kumari 👋
+# 👋 Hey there! I'm Diksha Kumari
 
-Frontend Developer | React Developer
+\<div align="center">
 
-I'm a frontend developer with 3 year of professional experience, focused on building responsive and user-friendly web applications.
+### 💻 Frontend Developer | React Developer | Aspiring AI Engineer
 
-I enjoy creating clean user interfaces, developing reusable React components, and learning modern frontend technologies.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8A5CF6&center=true&vCenter=true&width=600&lines=Building+beautiful+web+experiences+%F0%9F%8E%A8;Creating+responsive+React+applications+%E2%9A%9B%EF%B8%8F;Exploring+Python+and+Generative+AI+%F0%9F%A4%96;Turning+ideas+into+working+projects+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=8A5CF6\&center=true\&vCenter=true\&width=600\&lines=Building+beautiful+web+experiences+%F0%9F%8E%A8;Creating+responsive+React+applications+%E2%9A%9B%EF%B8%8F;Exploring+Python+and+Generative+AI+%F0%9F%A4%96;Turning+ideas+into+working+projects+%F0%9F%9A%80)" alt="Typing animation" />
 
-👩‍💻 About Me
+\</div>
 
-💼 I have 3 year of professional development experience.
+---
 
-⚛️ I work with React and frontend technologies.
+## 🚀 About Me
 
-🌱 I'm continuously improving my JavaScript and TypeScript skills.
+I'm a developer with **3 years of professional experience** building responsive and user-friendly web applications.
 
-🎨 I'm interested in UI development and creating responsive web experiences.
+I love turning ideas into interactive digital experiences, creating reusable components, and writing clean, maintainable code.
 
-🚀 I enjoy building projects that solve practical problems.
+Currently, I'm exploring the exciting world of **AI Engineering**, expanding my knowledge of Python, backend development, and Generative AI.
 
-🛠️ Technical Skills
+- 💼 3 years of professional frontend development experience.
+- ⚛️ React and JavaScript enthusiast.
+- 🎨 Interested in UI/UX and modern web experiences.
+- 🐍 Currently learning Python and backend development.
+- 🤖 Exploring Generative AI, LLMs, and AI-powered applications.
+- 🎯 Working towards becoming an AI Application Developer.
 
-Frontend:
+---
 
-HTML5
+## 🛠️ Tech Stack
 
-CSS3
+### Frontend Development
 
-JavaScript
+\<p>
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
+\<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)"/>
+\</p>
 
-React.js
+### Tools & Other Technologies
 
-TypeScript
+\<p> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge\&logo=vuedotjs\&logoColor=white)"/> \</p>
 
-Tailwind CSS
+### 🌱 Currently Learning
 
-Tools:
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Generative_AI-8A5CF6?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A5CF6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LLMs-6A5ACD?style=for-the-badge](https://img.shields.io/badge/LLMs-6A5ACD?style=for-the-badge)"/>
+\</p>
 
-Git
+---
 
-GitHub
+## 💡 Featured Projects
 
-VS Code
+### ✈️ Smart Travel Agency Dashboard
 
-npm
+A dashboard application built with React, TypeScript, and Tailwind CSS.
 
-Other Technologies:
+### 🌐 Personal Portfolio Website
 
-Vue.js
+A responsive portfolio website showcasing my development journey, skills, and projects.
 
-Material UI
+### 🌦️ Weather App
 
-Keep only technologies you can genuinely discuss in an interview.
+A weather application demonstrating API integration and dynamic frontend interfaces.
 
-🚀 Featured Projects
+*More projects and AI experiments coming soon!*
 
-1. Smart Travel Agency Dashboard
+---
 
-A travel agency dashboard developed using React, TypeScript and Tailwind CSS.
+## 🤖 My Journey into AI Engineering
 
-View Project
+I'm currently following the **IBM AI Developer Professional Certificate** on Coursera.
 
-2. Personal Portfolio Website
+My learning roadmap:
 
-A personal portfolio website built with React to showcase my skills and projects.
+- 🐍 Python programming
+- ⚙️ Backend development and REST APIs
+- 🧠 Generative AI and Large Language Models
+- 💬 Prompt engineering and LLM APIs
+- 🔎 Embeddings and Retrieval-Augmented Generation (RAG)
+- 🚀 Building and deploying AI-powered applications
 
-View Project
+📌 **Follow my learning journey:**
+[AI Engineering Journey Repository](https://github.com/Diksha0608/ai-engineering-journey)
 
-3. Weather App
+---
 
-A weather application demonstrating frontend development and API integration.
+## 📊 GitHub Overview
 
-View Project
+\<div align="center">
 
-📫 Connect With Me
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Diksha0608&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Diksha0608\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub statistics"/>
 
-GitHub: https://github.com/Diksha0608
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Diksha0608&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Diksha0608\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
 
-LinkedIn: https://www.linkedin.com/in/dkunj9/
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Diksha0608&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Diksha0608\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
 
-⭐ Thank you for visiting my GitHub profile !
+\</div>
+
+---
+
+## 🌐 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/dkunj9/](https://www.linkedin.com/in/dkunj9/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/Diksha0608](https://github.com/Diksha0608)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ✨ "Learning. Building. Growing."
+
+Thanks for stopping by! Feel free to explore my repositories and connect with me.
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%"/>
+
+\</div>
