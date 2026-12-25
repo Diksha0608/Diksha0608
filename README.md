@@ -85,9 +85,14 @@ My learning roadmap:
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Diksha0608&show_icons=true&theme=tokyonight&hide_border=true)
+### 🌱 My Coding Journey
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Diksha0608&layout=compact&theme=tokyonight&hide_border=true)
+- 💻 Building frontend applications with React.
+- 🐍 Practising Python fundamentals.
+- 🤖 Exploring Generative AI and AI application development.
+- 🚀 Working on practical projects and improving my GitHub portfolio.
+
+**Explore my repositories:** [github.com/Diksha0608](https://github.com/Diksha0608)
 
 ---
 
